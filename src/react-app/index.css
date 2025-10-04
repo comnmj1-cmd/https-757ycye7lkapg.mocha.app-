@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Cairo', 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  direction: rtl;
+}
+
+* {
+  direction: rtl;
+}
+
+html {
+  direction: rtl;
+}
+
+body {
+  direction: rtl;
+}
